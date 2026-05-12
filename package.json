@@ -1,0 +1,26 @@
+{
+  "name": "novasyncsolutions-onboarding",
+  "version": "1.0.0",
+  "description": "An interactive onboarding training course from NovaSync Solutions built with Articulate RISE",
+  "main": "index.html",
+  "scripts": {
+    "serve": "python -m http.server 8000",
+    "test": "echo \"No tests configured\""
+  },
+  "keywords": [
+    "onboarding",
+    "training",
+    "e-learning",
+    "rise",
+    "articulate"
+  ],
+  "author": "NovaSync Solutions",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/uplifted1234567-source/Novasyncsolutions"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
